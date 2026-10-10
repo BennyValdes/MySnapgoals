@@ -129,7 +129,8 @@ private fun BarCell(
     overdueCount: Int,
     label: String
 ) {
-    val trackColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.28f)
+    // onSurface at low alpha stays visible on every theme surface, light or dark
+    val trackColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f)
     val completedColor = MaterialTheme.colorScheme.secondary
     val pendingColor = MaterialTheme.colorScheme.primary
     val overdueColor = MaterialTheme.colorScheme.error

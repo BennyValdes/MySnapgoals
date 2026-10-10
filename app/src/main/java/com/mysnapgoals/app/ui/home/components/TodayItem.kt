@@ -1,6 +1,7 @@
 package com.mysnapgoals.app.ui.home.components
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -77,7 +78,7 @@ fun TodayItem(
             if (model.isDone) {
                 IconButton(
                     onClick = { onUncomplete(model.id) },
-                    modifier = Modifier.size(32.dp)
+                    modifier = Modifier.size(48.dp)
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.ic_checkbox_checked),
@@ -89,7 +90,7 @@ fun TodayItem(
             } else {
                 IconButton(
                     onClick = { onToggleDone(model.id) },
-                    modifier = Modifier.size(32.dp)
+                    modifier = Modifier.size(48.dp)
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.ic_checkbox_outline),
@@ -135,37 +136,49 @@ fun TodayItem(
             }
 
             if (isGoal && !model.isDone) {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(0.dp)) {
                     IconButton(
                         onClick = { onDecrement(model.id) },
-                        modifier = Modifier
-                            .size(36.dp)
-                            .background(
-                                color = MaterialTheme.colorScheme.surfaceVariant,
-                                shape = RoundedCornerShape(12.dp)
-                            )
+                        // 48dp touch target, 36dp visual chip
+                        modifier = Modifier.size(48.dp)
                     ) {
-                        Icon(
-                            painter = painterResource(R.drawable.ic_remove),
-                            contentDescription = stringResource(R.string.content_desc_decrement),
-                            tint = onContainer
-                        )
+                        Box(
+                            modifier = Modifier
+                                .size(36.dp)
+                                .background(
+                                    color = MaterialTheme.colorScheme.surfaceVariant,
+                                    shape = RoundedCornerShape(12.dp)
+                                ),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Icon(
+                                painter = painterResource(R.drawable.ic_remove),
+                                contentDescription = stringResource(R.string.content_desc_decrement),
+                                tint = onContainer
+                            )
+                        }
                     }
 
                     IconButton(
                         onClick = { onIncrement(model.id) },
-                        modifier = Modifier
-                            .size(36.dp)
-                            .background(
-                                color = MaterialTheme.colorScheme.surfaceVariant,
-                                shape = RoundedCornerShape(12.dp)
-                            )
+                        // 48dp touch target, 36dp visual chip
+                        modifier = Modifier.size(48.dp)
                     ) {
-                        Icon(
-                            painter = painterResource(R.drawable.ic_add),
-                            contentDescription = stringResource(R.string.content_desc_increment),
-                            tint = onContainer
-                        )
+                        Box(
+                            modifier = Modifier
+                                .size(36.dp)
+                                .background(
+                                    color = MaterialTheme.colorScheme.surfaceVariant,
+                                    shape = RoundedCornerShape(12.dp)
+                                ),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Icon(
+                                painter = painterResource(R.drawable.ic_add),
+                                contentDescription = stringResource(R.string.content_desc_increment),
+                                tint = onContainer
+                            )
+                        }
                     }
                 }
             }

@@ -5,7 +5,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
 
     <application
         android:name=".SnapGoalsApplication"
@@ -29,10 +29,16 @@
             </intent-filter>
         </activity>
 
+        <!-- specialUse: a user-started Pomodoro countdown that must keep running and show its
+             remaining time while the app is in the background. It plays no media. -->
         <service
             android:name=".pomodoro.PomodoroService"
             android:exported="false"
-            android:foregroundServiceType="mediaPlayback" />
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Pomodoro focus timer: user-started countdown shown in an ongoing notification" />
+        </service>
     </application>
 
 </manifest>

@@ -24,7 +24,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import com.mysnapgoals.app.R
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
@@ -49,7 +50,7 @@ fun HabitProgressCard(
             modifier =
                 Modifier
                     .fillMaxWidth()
-                    .border(1.dp, Color(0xFFE9EEF3), shape)
+                    .border(1.dp, MaterialTheme.colorScheme.outlineVariant, shape)
                     .padding(16.dp)
         ) {
             Row(
@@ -61,13 +62,13 @@ fun HabitProgressCard(
                         Modifier
                             .size(36.dp)
                             .clip(CircleShape)
-                            .background(Color(0xFFE9FFF1)),
+                            .background(MaterialTheme.colorScheme.secondary.copy(alpha = 0.15f)),
                     contentAlignment = Alignment.Center
                 ) {
                     Icon(
                         imageVector = Icons.Filled.Check,
                         contentDescription = null,
-                        tint = Color(0xFF16A34A),
+                        tint = MaterialTheme.colorScheme.secondary,
                         modifier = Modifier.size(18.dp)
                     )
                 }
@@ -81,31 +82,22 @@ fun HabitProgressCard(
                         text = title,
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.SemiBold,
-                        color = Color(0xFF0F172A)
+                        color = MaterialTheme.colorScheme.onSurface
                     )
                     Spacer(Modifier.height(4.dp))
                     Text(
                         text = subtitle,
                         style = MaterialTheme.typography.bodySmall,
-                        color = Color(0xFF64748B)
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
 
-                Row(
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Text(
-                        text = streakCount.toString(),
-                        style = MaterialTheme.typography.labelLarge,
-                        fontWeight = FontWeight.SemiBold,
-                        color = Color(0xFFF97316)
-                    )
-                    Spacer(Modifier.width(4.dp))
-                    Text(
-                        text = "🔥",
-                        style = MaterialTheme.typography.labelLarge
-                    )
-                }
+                Text(
+                    text = stringResource(R.string.habit_streak, streakCount),
+                    style = MaterialTheme.typography.labelLarge,
+                    fontWeight = FontWeight.SemiBold,
+                    color = MaterialTheme.colorScheme.primary
+                )
             }
 
             Spacer(Modifier.height(14.dp))
@@ -115,16 +107,16 @@ fun HabitProgressCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "Progress",
+                    text = stringResource(R.string.habit_progress),
                     style = MaterialTheme.typography.labelMedium,
-                    color = Color(0xFF64748B)
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
                 Spacer(Modifier.weight(1f))
                 Text(
                     text = "${progressPercent.coerceIn(0, 100)}%",
                     style = MaterialTheme.typography.labelMedium,
                     fontWeight = FontWeight.SemiBold,
-                    color = Color(0xFF0F172A)
+                    color = MaterialTheme.colorScheme.onSurface
                 )
             }
 
@@ -137,8 +129,8 @@ fun HabitProgressCard(
                         .fillMaxWidth()
                         .height(8.dp)
                         .clip(RoundedCornerShape(999.dp)),
-                color = Color(0xFF16A34A),
-                trackColor = Color(0xFFE5E7EB)
+                color = MaterialTheme.colorScheme.secondary,
+                trackColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f)
             )
         }
     }

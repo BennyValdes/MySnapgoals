@@ -38,6 +38,12 @@ import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import java.util.Locale
 import kotlinx.coroutines.delay
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.ui.semantics.Role
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -132,7 +138,9 @@ fun EditGoalComponent(
         title = { Text(stringResource(R.string.edit_goal_title)) },
         text = {
             Column(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 OutlinedTextField(
@@ -148,20 +156,22 @@ fun EditGoalComponent(
                 )
 
                 Text(stringResource(R.string.periodicity_title))
-                PeriodicityRadioRow(stringResource(R.string.periodicity_daily), periodicity == GoalPeriodicity.DAILY) {
-                    periodicity = GoalPeriodicity.DAILY
-                }
-                PeriodicityRadioRow(stringResource(R.string.periodicity_weekly), periodicity == GoalPeriodicity.WEEKLY) {
-                    periodicity = GoalPeriodicity.WEEKLY
-                }
-                PeriodicityRadioRow(stringResource(R.string.periodicity_monthly), periodicity == GoalPeriodicity.MONTHLY) {
-                    periodicity = GoalPeriodicity.MONTHLY
-                }
-                PeriodicityRadioRow(stringResource(R.string.periodicity_semester), periodicity == GoalPeriodicity.SEMESTRAL) {
-                    periodicity = GoalPeriodicity.SEMESTRAL
-                }
-                PeriodicityRadioRow(stringResource(R.string.periodicity_annual), periodicity == GoalPeriodicity.ANNUAL) {
-                    periodicity = GoalPeriodicity.ANNUAL
+                Column(modifier = Modifier.selectableGroup()) {
+                    PeriodicityRadioRow(stringResource(R.string.periodicity_daily), periodicity == GoalPeriodicity.DAILY) {
+                        periodicity = GoalPeriodicity.DAILY
+                    }
+                    PeriodicityRadioRow(stringResource(R.string.periodicity_weekly), periodicity == GoalPeriodicity.WEEKLY) {
+                        periodicity = GoalPeriodicity.WEEKLY
+                    }
+                    PeriodicityRadioRow(stringResource(R.string.periodicity_monthly), periodicity == GoalPeriodicity.MONTHLY) {
+                        periodicity = GoalPeriodicity.MONTHLY
+                    }
+                    PeriodicityRadioRow(stringResource(R.string.periodicity_semester), periodicity == GoalPeriodicity.SEMESTRAL) {
+                        periodicity = GoalPeriodicity.SEMESTRAL
+                    }
+                    PeriodicityRadioRow(stringResource(R.string.periodicity_annual), periodicity == GoalPeriodicity.ANNUAL) {
+                        periodicity = GoalPeriodicity.ANNUAL
+                    }
                 }
 
                 Row(
@@ -245,13 +255,13 @@ private fun PeriodicityRadioRow(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .clickable(onClick = onClick)
-            .padding(vertical = 6.dp),
+            .heightIn(min = 48.dp)
+            .selectable(selected = selected, role = Role.RadioButton, onClick = onClick),
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(label)
-        RadioButton(selected = selected, onClick = onClick)
+        RadioButton(selected = selected, onClick = null)
     }
 }
 

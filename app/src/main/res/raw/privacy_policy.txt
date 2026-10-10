@@ -1,59 +1,59 @@
-Privacy Policy for mySnapgoals
+Política de Privacidad de mySnapgoals
 
-Effective date: 2026-03-23
+Fecha de vigencia: 2026-10-09
 
-mySnapgoals respects your privacy. This app is designed to work primarily on your device and does not require creating an account or connecting to a backend service.
+mySnapgoals es desarrollada por labpb2v. Respetamos tu privacidad. Esta app está diseñada para funcionar principalmente en tu dispositivo y no requiere crear una cuenta ni conectarse a un servidor.
 
-Information We Collect
+Información que recopilamos
 
-mySnapgoals stores the information you enter directly in the app, such as:
+mySnapgoals guarda la información que tú ingresas directamente en la app, por ejemplo:
 
-- goals and to-dos
-- progress history related to your goals
-- app settings and preferences
-- Pomodoro-related preferences
+- metas y pendientes
+- historial de avance de tus metas
+- ajustes y preferencias de la app
+- preferencias del Pomodoro
 
-This information is stored locally on your device.
+Esta información se guarda localmente en tu dispositivo.
 
-Information We Do Not Collect
+Información que no recopilamos
 
-mySnapgoals does not:
+mySnapgoals no:
 
-- create user accounts
-- operate its own backend server
-- collect personal information on a remote server
-- sell your data
-- use advertising SDKs
-- use analytics or tracking SDKs
+- crea cuentas de usuario
+- opera un servidor propio
+- recopila información personal en un servidor remoto
+- vende tus datos
+- usa SDK de publicidad
+- usa SDK de analítica ni de rastreo
 
-Permissions
+Permisos
 
-mySnapgoals may request the following permissions only to support app features:
+mySnapgoals puede solicitar los siguientes permisos solo para que funcionen sus características:
 
-- POST_NOTIFICATIONS: used to show notifications for timers and app activity when enabled by the user
-- VIBRATE: used for timer or reminder vibration feedback
-- FOREGROUND_SERVICE and FOREGROUND_SERVICE_MEDIA_PLAYBACK: used to keep the Pomodoro timer active and visible while running
+- POST_NOTIFICATIONS: para mostrar notificaciones de temporizadores y de la app, cuando tú las activas
+- VIBRATE: para la vibración del temporizador o recordatorios
+- FOREGROUND_SERVICE y FOREGROUND_SERVICE_SPECIAL_USE: para mantener activo y visible el temporizador Pomodoro mientras está corriendo
 
-These permissions are used only for app functionality on your device.
+Estos permisos se usan únicamente para el funcionamiento de la app en tu dispositivo.
 
-Data Sharing
+Compartir datos
 
-mySnapgoals does not share your data with third parties.
+mySnapgoals no comparte tus datos con terceros.
 
-Data Storage and Security
+Almacenamiento y seguridad
 
-Your data is stored locally on your device using on-device storage mechanisms. Because no backend service is used, your information is not transmitted to our servers.
+Tus datos se guardan localmente en tu dispositivo. Como no se usa ningún servidor, tu información no se envía a nuestros servidores.
 
-You are responsible for the security of your device and any device-level backups that may apply.
+Eres responsable de la seguridad de tu dispositivo y de los respaldos del dispositivo que pudieran aplicar.
 
-Children
+Menores de edad
 
-mySnapgoals is not directed specifically to children under 13, and it does not knowingly collect personal information from children through a backend service or remote account system.
+mySnapgoals no está dirigida específicamente a menores de 13 años y no recopila a sabiendas información personal de menores mediante un servidor o un sistema de cuentas remoto.
 
-Changes to This Privacy Policy
+Cambios a esta política
 
-This Privacy Policy may be updated in the future if the app's features or data practices change. Any updates should be published together with the latest app release information.
+Esta Política de Privacidad puede actualizarse si cambian las funciones de la app o el manejo de datos. Cualquier actualización se publicará junto con la información de la versión más reciente de la app.
 
-Contact
+Contacto
 
-If you publish mySnapgoals on Google Play, add a valid support email or contact method before release.
+Si tienes preguntas sobre esta Política de Privacidad, escríbenos a support@labpb2v.com.

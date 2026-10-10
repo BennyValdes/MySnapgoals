@@ -37,7 +37,7 @@ fun DropDownMenu(
     Surface(
         modifier = modifier,
         shape = shape,
-        color = Color(0xFFF6EFE6),
+        color = MaterialTheme.colorScheme.surfaceContainerHigh,
         shadowElevation = 18.dp,
         tonalElevation = 0.dp,
         onClick = onClick
@@ -49,7 +49,7 @@ fun DropDownMenu(
                     .fillMaxWidth()
                     .border(
                         width = 1.5.dp,
-                        color = Color.Black.copy(alpha = 0.85f),
+                        color = MaterialTheme.colorScheme.outline,
                         shape = shape
                     )
         ) {
@@ -72,7 +72,7 @@ fun DropDownMenu(
 
             Text(
                 text = label,
-                color = Color(0xFF1F1F1F),
+                color = MaterialTheme.colorScheme.onSurface,
                 style = MaterialTheme.typography.titleMedium,
                 modifier =
                     Modifier
@@ -86,15 +86,13 @@ fun DropDownMenu(
                         .padding(end = 6.dp)
                         .size(height - 8.dp)
                         .clip(CircleShape)
-                        .background(
-                            Color(0xFF1F1F1F)
-                        ),
+                        .background(MaterialTheme.colorScheme.onSurface),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
                     imageVector = Icons.Filled.KeyboardArrowDown,
                     contentDescription = null,
-                    tint = Color(0xFFF6EFE6),
+                    tint = MaterialTheme.colorScheme.surface,
                     modifier = Modifier.size(22.dp)
                 )
             }

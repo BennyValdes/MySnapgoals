@@ -108,4 +108,6 @@
     <string name="content_desc_pending">Pendiente</string>
     <string name="content_desc_decrement">Reducir</string>
     <string name="content_desc_increment">Incrementar</string>
+    <string name="habit_streak">%d días seguidos</string>
+    <string name="habit_progress">Progreso</string>
 </resources>

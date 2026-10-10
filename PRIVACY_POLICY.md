@@ -1,8 +1,14 @@
 # Privacy Policy for mySnapgoals
 
-Effective date: 2026-03-23
+This is the canonical text, published at `labpb2v.com/mysnapgoals/privacy` and mirrored inside the app
+(`raw-en/privacy_policy.txt` in English, `raw/privacy_policy.txt` in Spanish). Spanish web version: `labpb2v.com/mysnapgoals/privacidad`.
+**Keep all three in sync — update this file, then copy the body into both `.txt` resources (or vice versa).**
 
-mySnapgoals respects your privacy. This app is designed to work primarily on your device and does not require creating an account or connecting to a backend service.
+---
+
+Effective date: 2026-10-09
+
+mySnapgoals is developed by labpb2v. We respect your privacy. This app is designed to work primarily on your device and does not require creating an account or connecting to a backend service.
 
 ## Information We Collect
 
@@ -30,9 +36,9 @@ mySnapgoals does not:
 
 mySnapgoals may request the following permissions only to support app features:
 
-- `POST_NOTIFICATIONS`: used to show notifications for timers and app activity when enabled by the user
-- `VIBRATE`: used for timer or reminder vibration feedback
-- `FOREGROUND_SERVICE` and `FOREGROUND_SERVICE_MEDIA_PLAYBACK`: used to keep the Pomodoro timer active and visible while running
+- POST_NOTIFICATIONS: used to show notifications for timers and app activity when enabled by the user
+- VIBRATE: used for timer or reminder vibration feedback
+- FOREGROUND_SERVICE and FOREGROUND_SERVICE_SPECIAL_USE: used to keep the Pomodoro timer active and visible while running
 
 These permissions are used only for app functionality on your device.
 
@@ -56,4 +62,4 @@ This Privacy Policy may be updated in the future if the app's features or data p
 
 ## Contact
 
-If you publish mySnapgoals on Google Play, add a valid support email or contact method here before release.
+If you have questions about this Privacy Policy, contact us at support@labpb2v.com.

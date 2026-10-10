@@ -8,6 +8,7 @@ import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import com.mysnapgoals.app.settings.AppTheme
 
@@ -17,13 +18,13 @@ private val DarkColorScheme = darkColorScheme(
     onSurface = Beige,
     onBackground = Beige,
 
-    primary = BlueFantastic,
-    onPrimary = Beige,
+    primary = MistBlue,
+    onPrimary = ChineseBlack,
     primaryContainer = DarkJungle,
     onPrimaryContainer = Beige,
 
-    secondary = Charcoal,
-    onSecondary = Beige,
+    secondary = SageMist,
+    onSecondary = ChineseBlack,
     secondaryContainer = DarkJungle,
     onSecondaryContainer = Beige,
 
@@ -37,7 +38,13 @@ private val DarkColorScheme = darkColorScheme(
 
     outline = Beige.copy(alpha = 0.8f),
     outlineVariant = Beige.copy(alpha = 0.55f),
-    error = PinkDust
+    error = PinkDust,
+
+    surfaceContainerLowest = ChineseBlack,
+    surfaceContainerLow = DarkJungle,
+    surfaceContainer = BlueAbyssal,
+    surfaceContainerHigh = BlueAbyssal,
+    surfaceContainerHighest = BlueFantastic
 )
 
 private val LightColorScheme = lightColorScheme(
@@ -46,18 +53,18 @@ private val LightColorScheme = lightColorScheme(
     onSurface = Graphite,
     onBackground = Graphite,
 
-    primary = TaupeSoft,
-    onPrimary = Graphite,
+    primary = TaupeDeep,
+    onPrimary = NearWhite,
     primaryContainer = Sand,
     onPrimaryContainer = Graphite,
 
-    secondary = Pebble,
-    onSecondary = Graphite,
+    secondary = SageDeep,
+    onSecondary = NearWhite,
     secondaryContainer = Sand,
     onSecondaryContainer = Graphite,
 
     tertiary = Rose,
-    onTertiary = Graphite,
+    onTertiary = GraphiteDeep,
     tertiaryContainer = NearWhite,
     onTertiaryContainer = Graphite,
 
@@ -66,7 +73,13 @@ private val LightColorScheme = lightColorScheme(
 
     outline = Graphite,
     outlineVariant = Graphite.copy(alpha = 0.45f),
-    error = PinkPlum
+    error = PinkPlum,
+
+    surfaceContainerLowest = Color.White,
+    surfaceContainerLow = NearWhite,
+    surfaceContainer = WarmIvory,
+    surfaceContainerHigh = WarmIvory,
+    surfaceContainerHighest = Sand
 )
 
 private val PinkLightColorScheme = lightColorScheme(
@@ -75,13 +88,13 @@ private val PinkLightColorScheme = lightColorScheme(
     onSurface = PinkPlum,
     onBackground = PinkPlum,
 
-    primary = PinkRose,
+    primary = PinkBerry,
     onPrimary = PinkCream,
     primaryContainer = PinkDust,
     onPrimaryContainer = PinkPlum,
 
-    secondary = PinkDust,
-    onSecondary = PinkPlum,
+    secondary = PinkWine,
+    onSecondary = PinkCream,
     secondaryContainer = PinkBlush,
     onSecondaryContainer = PinkPlum,
 
@@ -95,7 +108,13 @@ private val PinkLightColorScheme = lightColorScheme(
 
     outline = PinkPlum,
     outlineVariant = PinkPlum.copy(alpha = 0.45f),
-    error = PinkPlum
+    error = PinkPlum,
+
+    surfaceContainerLowest = Color.White,
+    surfaceContainerLow = PinkCream,
+    surfaceContainer = PinkBlush,
+    surfaceContainerHigh = PinkBlush,
+    surfaceContainerHighest = PinkDust
 )
 
 private val PinkDarkColorScheme = darkColorScheme(
@@ -104,8 +123,8 @@ private val PinkDarkColorScheme = darkColorScheme(
     onSurface = PinkCream,
     onBackground = PinkCream,
 
-    primary = PinkRose,
-    onPrimary = PinkCream,
+    primary = PinkDust,
+    onPrimary = PinkNight,
     primaryContainer = PinkPlum,
     onPrimaryContainer = PinkCream,
 
@@ -124,7 +143,13 @@ private val PinkDarkColorScheme = darkColorScheme(
 
     outline = PinkCream.copy(alpha = 0.8f),
     outlineVariant = PinkCream.copy(alpha = 0.55f),
-    error = PinkPlum
+    error = PinkPetal,
+
+    surfaceContainerLowest = PinkNight,
+    surfaceContainerLow = PinkNight,
+    surfaceContainer = PinkPlum,
+    surfaceContainerHigh = PinkPlum,
+    surfaceContainerHighest = PinkPlum
 )
 
 private val CoffeeLightColorScheme = lightColorScheme(
@@ -133,13 +158,13 @@ private val CoffeeLightColorScheme = lightColorScheme(
     onSurface = CoffeeMocha,
     onBackground = CoffeeMocha,
 
-    primary = CoffeeCaramel,
+    primary = CoffeeRoast,
     onPrimary = CoffeeCream,
     primaryContainer = CoffeeLatte,
     onPrimaryContainer = CoffeeMocha,
 
-    secondary = CoffeeLatte,
-    onSecondary = CoffeeMocha,
+    secondary = CoffeeSage,
+    onSecondary = CoffeeCream,
     secondaryContainer = CoffeeMilk,
     onSecondaryContainer = CoffeeMocha,
 
@@ -153,7 +178,13 @@ private val CoffeeLightColorScheme = lightColorScheme(
 
     outline = CoffeeMocha,
     outlineVariant = CoffeeMocha.copy(alpha = 0.45f),
-    error = PinkDust
+    error = PinkPlum,
+
+    surfaceContainerLowest = Color.White,
+    surfaceContainerLow = CoffeeCream,
+    surfaceContainer = CoffeeMilk,
+    surfaceContainerHigh = CoffeeMilk,
+    surfaceContainerHighest = CoffeeLatte
 )
 
 private val CoffeeDarkColorScheme = darkColorScheme(
@@ -162,13 +193,13 @@ private val CoffeeDarkColorScheme = darkColorScheme(
     onSurface = CoffeeCream,
     onBackground = CoffeeCream,
 
-    primary = CoffeeMocha,
-    onPrimary = CoffeeCream,
+    primary = CoffeeLatte,
+    onPrimary = CoffeeEspresso,
     primaryContainer = CoffeeEspresso,
     onPrimaryContainer = CoffeeCream,
 
     secondary = CoffeeCaramel,
-    onSecondary = CoffeeMocha,
+    onSecondary = CoffeeEspresso,
     secondaryContainer = CoffeeEspresso,
     onSecondaryContainer = CoffeeCream,
 
@@ -182,8 +213,23 @@ private val CoffeeDarkColorScheme = darkColorScheme(
 
     outline = CoffeeCream.copy(alpha = 0.7f),
     outlineVariant = CoffeeCream.copy(alpha = 0.45f),
-    error = PinkDust
+    error = PinkDust,
+
+    surfaceContainerLowest = CoffeeEspresso,
+    surfaceContainerLow = CoffeeEspresso,
+    surfaceContainer = CoffeeEspresso,
+    surfaceContainerHigh = CoffeeMocha,
+    surfaceContainerHighest = CoffeeMocha
 )
+
+/** Whether [themeOption] renders dark. Also drives the status/navigation bar icon color. */
+@Composable
+fun isAppInDarkTheme(themeOption: AppTheme): Boolean = when (themeOption) {
+    AppTheme.DARK -> true
+    AppTheme.LIGHT -> false
+    AppTheme.PINK -> isSystemInDarkTheme()
+    AppTheme.COFFEE -> isSystemInDarkTheme()
+}
 
 @Composable
 fun SnapGoalsTheme(
@@ -191,12 +237,7 @@ fun SnapGoalsTheme(
     themeOption: AppTheme = AppTheme.LIGHT,
     content: @Composable () -> Unit
 ) {
-    val darkTheme = when (themeOption) {
-        AppTheme.DARK -> true
-        AppTheme.LIGHT -> false
-        AppTheme.PINK -> isSystemInDarkTheme()
-        AppTheme.COFFEE -> isSystemInDarkTheme()
-    }
+    val darkTheme = isAppInDarkTheme(themeOption)
 
     val colorScheme = when {
         themeOption == AppTheme.PINK -> if (darkTheme) PinkDarkColorScheme else PinkLightColorScheme
