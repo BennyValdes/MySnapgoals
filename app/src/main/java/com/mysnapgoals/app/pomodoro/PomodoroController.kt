@@ -2,6 +2,7 @@ package com.mysnapgoals.app.pomodoro
 
 import android.content.Context
 import android.content.Intent
+import androidx.core.content.ContextCompat
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -58,7 +59,7 @@ object PomodoroController {
             extras.forEach { (key, value) -> putExtra(key, value) }
         }
         if (useForeground) {
-            context.startForegroundService(intent)
+            ContextCompat.startForegroundService(context, intent)
         } else {
             context.startService(intent)
         }
