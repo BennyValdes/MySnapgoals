@@ -49,13 +49,27 @@ fun CalendarBanner(
                 modifier = Modifier.weight(1f),
                 contentAlignment = Alignment.CenterStart
             ) {
-                Text(
-                    text = timeText,
-                    style = MaterialTheme.typography.displaySmall,
-                    fontWeight = FontWeight.SemiBold,
-                    maxLines = 1,
-                    overflow = TextOverflow.Clip
-                )
+                // Localized short time can carry a day-period suffix ("4:17 p. m.", "4:17 PM").
+                // Show it smaller next to the digits so the clock never gets clipped.
+                val (clock, dayPeriod) = splitDayPeriod(timeText)
+                Row(verticalAlignment = Alignment.Bottom) {
+                    Text(
+                        text = clock,
+                        style = MaterialTheme.typography.displaySmall,
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 1,
+                        softWrap = false
+                    )
+                    if (dayPeriod != null) {
+                        Text(
+                            text = dayPeriod,
+                            style = MaterialTheme.typography.labelLarge,
+                            maxLines = 1,
+                            softWrap = false,
+                            modifier = Modifier.padding(start = 4.dp, bottom = 6.dp)
+                        )
+                    }
+                }
             }
 
             // No weight here: the button takes the width its label needs (intrinsic width, since
@@ -112,4 +126,9 @@ fun PreviewCalendarBanner() {
             dateText= "2025/12/31"
         )
     }
+}
+
+private fun splitDayPeriod(time: String): Pair<String, String?> {
+    val match = Regex("""^(\S+)[\s\u00A0\u202F]+(.+)$""").find(time.trim()) ?: return time to null
+    return match.groupValues[1] to match.groupValues[2]
 }

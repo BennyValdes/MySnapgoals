@@ -12,7 +12,7 @@
 
     <string name="home_today_title">Today</string>
     <string name="home_today_empty">Nothing pending for today.</string>
-    <string name="home_total_title">Todo</string>
+    <string name="home_total_title">My list</string>
     <string name="home_due_date">Due date: %1$s</string>
     <string name="home_due_date_today">Today</string>
     <string name="home_due_date_none">No date</string>
