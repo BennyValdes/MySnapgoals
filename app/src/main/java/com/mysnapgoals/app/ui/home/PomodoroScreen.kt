@@ -15,6 +15,8 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Icon
@@ -107,6 +109,7 @@ fun PomodoroScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
+                .verticalScroll(rememberScrollState())
                 .padding(horizontal = 20.dp)
                 .padding(top = topPadding, bottom = bottomPadding),
             verticalArrangement = Arrangement.SpaceBetween
@@ -173,8 +176,7 @@ fun PomodoroScreen(
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(vertical = 50.dp)
-                    .weight(1f),
+                    .padding(vertical = 50.dp),
                 verticalArrangement = Arrangement.spacedBy(50.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
